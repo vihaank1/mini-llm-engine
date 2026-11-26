@@ -1,0 +1,16 @@
+CPU | torch=2.15.0+cpu | threads=1| warmup=3 | repeats=15
+
+Prompt lengths=[16, 16, 16, 16]; 16 decode steps
+grouped: 8.556 ms,IQR=[8.401, 8.932] ms, calls=16
+ragged: 8.661 ms,IQR=[8.331, 8.974] ms, calls=16
+Speedup: 0.99x
+
+Prompt lengths=[4, 8, 16, 32]; 16 decode steps
+grouped: 35.051 ms,IQR=[33.450, 40.639] ms, calls=64
+ragged: 10.070 ms,IQR=[9.339, 11.404] ms, calls=16
+Speedup: 3.48x
+
+Prompt lengths=[1, 1, 1, 64]; 16 decode steps
+grouped: 16.582 ms,IQR=[16.025, 17.246] ms, calls=32
+ragged: 8.826 ms,IQR=[8.613, 9.062] ms, calls=16
+Speedup: 1.88x

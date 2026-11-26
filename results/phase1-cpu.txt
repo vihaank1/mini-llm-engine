@@ -1,0 +1,2 @@
+CPU | PyTorch 2.15.0+cpu | torch.float32 | 1 thread
+P=16 N=8 | median 2.766 ms | 2892.6 output tokens/s

@@ -1,0 +1,9 @@
+Linux x86_64 3.12.14 2.15.0+cpu CPU FP32, 1 thread, seed=42
+Whole-model tensor bytes FP32/INT8: 115584 41216
+Max logit error: 0.007293581962585449 top-1 agreement: 1.0
+Four serial requests x 12 output tokens; 2 warmups, 8 measured repeats
+full-prefix: 25.830 ms, IQR [24.917, 26.872], 1858.3 output tok/s
+cached: 20.619 ms, IQR [18.781, 23.852], 2328.0 output tok/s
+int8-cached: 26.163 ms, IQR [24.341, 28.159], 1834.7 output tok/s
+speculative: 56.297 ms, IQR [54.081, 72.786], 852.6 output tok/s
+Speculative counters: {'proposed': 132, 'accepted': 0, 'target_calls': 48} cached baseline target calls: 48

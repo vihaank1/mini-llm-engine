@@ -1,0 +1,3 @@
+PASS: batched logits and generated tokens match references
+serial: 4.543 ms for both requests, 3522 output tok/s
+batched: 2.331 ms for both requests, 6863 output tok/s

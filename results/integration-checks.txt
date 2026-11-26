@@ -1,0 +1,15 @@
+test_invalid_inputs (test_runtime.BaselineTest.test_invalid_inputs) ... ok
+test_matches_reference (test_runtime.BaselineTest.test_matches_reference) ... ok
+test_acceptance_branches (phase3_final.check.Checks.test_acceptance_branches) ... ok
+test_quantization (phase3_final.check.Checks.test_quantization) ... ok
+test_verifier_logits (phase3_final.check.Checks.test_verifier_logits) ... ok
+test_forced_rejections (test_speculative_rounds.RoundTest.test_forced_rejections) ... ok
+test_exact_hit_and_eviction (test_scheduler.SchedulerTest.test_exact_hit_and_eviction) ... ok
+test_exhaustion_and_release (test_scheduler.SchedulerTest.test_exhaustion_and_release) ... ok
+test_physical_rows (test_scheduler.SchedulerTest.test_physical_rows) ... ok
+test_shared_workload (test_scheduler.SchedulerTest.test_shared_workload) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.910s
+
+OK

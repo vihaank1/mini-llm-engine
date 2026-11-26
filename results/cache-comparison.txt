@@ -1,0 +1,2 @@
+cached=False: first 0.353 ms, later 0.352 ms, 2838 tok/s
+cached=True: first 0.322 ms, later 0.269 ms, 3631 tok/s

@@ -1,0 +1,31 @@
+CPU FP32 | torch=2.15.0+cpu | threads=1 | warmup=3 | repeats=15
+
+B=1, prompt=16,decode_steps=32
+fixed=False: prefill=0.556 ms,decode=15.192 ms,IQR=[13.396, 16.910] ms,KV after prefill=2e+01 KiB
+fixed=True: prefill=0.678 ms,decode=18.372 ms,IQR=[16.972, 19.759] ms,KV after prefill=5e+01 KiB
+Decode speedup: 0.83x
+
+B=1, prompt=64,decode_steps=32
+fixed=False: prefill=0.751 ms,decode=12.759 ms,IQR=[12.354, 13.450] ms,KV after prefill=6e+01 KiB
+fixed=True: prefill=0.877 ms,decode=17.044 ms,IQR=[16.199, 17.423] ms,KV after prefill=1e+02 KiB
+Decode speedup: 0.75x
+
+B=1, prompt=128,decode_steps=32
+fixed=False: prefill=1.276 ms,decode=14.299 ms,IQR=[13.404, 15.053] ms,KV after prefill=1e+02 KiB
+fixed=True: prefill=1.423 ms,decode=17.608 ms,IQR=[16.244, 23.374] ms,KV after prefill=2e+02 KiB
+Decode speedup: 0.81x
+
+B=4, prompt=16,decode_steps=32
+fixed=False: prefill=0.684 ms,decode=16.175 ms,IQR=[15.420, 17.269] ms,KV after prefill=6e+01 KiB
+fixed=True: prefill=0.801 ms,decode=19.925 ms,IQR=[18.160, 20.325] ms,KV after prefill=2e+02 KiB
+Decode speedup: 0.81x
+
+B=4, prompt=64,decode_steps=32
+fixed=False: prefill=1.753 ms,decode=16.175 ms,IQR=[15.298, 16.956] ms,KV after prefill=3e+02 KiB
+fixed=True: prefill=1.756 ms,decode=19.136 ms,IQR=[18.825, 20.338] ms,KV after prefill=4e+02 KiB
+Decode speedup: 0.85x
+
+B=4, prompt=128,decode_steps=32
+fixed=False: prefill=3.157 ms,decode=16.095 ms,IQR=[15.610, 17.382] ms,KV after prefill=5e+02 KiB
+fixed=True: prefill=3.250 ms,decode=19.777 ms,IQR=[18.294, 22.321] ms,KV after prefill=6e+02 KiB
+Decode speedup: 0.81x

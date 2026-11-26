@@ -1,0 +1,4 @@
+CPU | torch=2.15.0+cpu | threads=1 | cached=False | outputs=48
+spec=False: 24.42 ms, IQR [22.97, 27.03], 1966 output tok/s
+spec=True: 50.59 ms, IQR [50.27, 57.78], 949 output tok/s
+target calls 48 -> 48; draft calls=132; accepted=0/132

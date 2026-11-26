@@ -1,0 +1,18 @@
+
+aligned | CPU | threads=1 | capacity=4
+grouped  total=14.35 ms  median TTFT=6.49 ms  10034 output tok/s  reused prompt tokens=0
+slots    total=19.85 ms  median TTFT=9.69 ms  7254 output tok/s  reused prompt tokens=0
+pages    total=44.74 ms  median TTFT=20.02 ms  3219 output tok/s  reused prompt tokens=0
+prefix   total=45.35 ms  median TTFT=20.30 ms  3175 output tok/s  reused prompt tokens=0
+
+mixed | CPU | threads=1 | capacity=4
+grouped  total=26.39 ms  median TTFT=11.34 ms  3410 output tok/s  reused prompt tokens=0
+slots    total=18.55 ms  median TTFT=8.12 ms  4852 output tok/s  reused prompt tokens=0
+pages    total=29.01 ms  median TTFT=12.44 ms  3103 output tok/s  reused prompt tokens=0
+prefix   total=35.86 ms  median TTFT=16.28 ms  2510 output tok/s  reused prompt tokens=0
+
+shared | CPU | threads=1 | capacity=4
+grouped  total=9.64 ms  median TTFT=4.45 ms  9956 output tok/s  reused prompt tokens=0
+slots    total=15.32 ms  median TTFT=7.78 ms  6266 output tok/s  reused prompt tokens=0
+pages    total=30.75 ms  median TTFT=14.49 ms  3122 output tok/s  reused prompt tokens=0
+prefix   total=29.12 ms  median TTFT=13.53 ms  3296 output tok/s  reused prompt tokens=184
